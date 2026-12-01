@@ -48,25 +48,37 @@ Construyendo mi camino en el desarrollo de software, aprendiendo a resolver prob
 
 ---
 
-### 🟢 01. PROGRAMACIÓN DAW | 2026–2027
 
-<a href="https://github.com/PablooRM/Programacion-DAW-2026-2027">
-  <img src="https://img.shields.io/badge/OPEN%20PROJECT-008F45?style=for-the-badge&logo=github&logoColor=white" alt="Open project">
-</a>
-<img src="https://img.shields.io/badge/C%23-.NET-008F45?style=for-the-badge&logo=csharp&logoColor=white" alt="C# .NET">
-<img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-008F45?style=for-the-badge" alt="In progress">
+<table>
+<tr>
+<td>
 
-Repositorio académico donde documento mi aprendizaje de programación con C#.
+<strong>🟢 01 / ACADEMIC PROJECT</strong>
 
-- Fundamentos de programación.
-- Programación estructurada y modular.
-- Arrays y cadenas.
-- Programación orientada a objetos.
-- Ejercicios prácticos organizados por unidades.
+# PROGRAMACIÓN DAW
 
----
+**Desarrollo de Aplicaciones Web · 2026–2027**
 
-**MORE PROJECTS LOADING...** `SYSTEM STATUS: ACTIVE`
+Repositorio de aprendizaje donde documento mi evolución en programación mediante C#, ejercicios prácticos y proyectos organizados por unidades.
+
+<img src="https://img.shields.io/badge/C%23-008F45?style=flat-square&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET-008F45?style=flat-square&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/GIT-008F45?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/IN_PROGRESS-008F45?style=flat-square" />
+
+**CONTENIDO**
+
+- Fundamentos de programación
+- Programación estructurada y modular
+- Arrays y cadenas
+- Programación orientada a objetos
+
+[↗ EXPLORAR REPOSITORIO](https://github.com/PablooRM/Programacion-DAW-2026-2027)
+
+</td>
+</tr>
+</table>
+
 
 
 ---
