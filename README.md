@@ -22,14 +22,41 @@ Construyendo mi camino en el desarrollo de software, aprendiendo a resolver prob
 
 ---
 
-## 🟢 Sobre mí
 
-- 🎓 Estudiante de Desarrollo de Aplicaciones Web (DAW).
-- 💻 Formación previa en Sistemas Microinformáticos y Redes (SMR).
-- 🧩 Aprendiendo programación orientada a objetos y diseño de soluciones.
-- 🗄️ Trabajando con bases de datos y SQL.
-- 🔧 Practicando control de versiones con Git y GitHub.
-- 📚 Comprometido con el aprendizaje continuo y la mejora constante.
+## 🟢 USER PROFILE
+
+<div align="center">
+
+`C:\MATRIX\USERS\PABLO> whoami`
+
+### PABLO RAMOS
+
+**Desarrollador en formación · DAW**
+
+</div>
+
+```text
+[ EDUCATION ]
+
+> Desarrollo de Aplicaciones Web (DAW)
+> Sistemas Microinformáticos y Redes (SMR)
+
+[ CURRENT OBJECTIVES ]
+
+> Object-Oriented Programming
+> Software Development
+> Databases & SQL
+> Git & Version Control
+
+[ SYSTEM MESSAGE ]
+
+> Learning continuously.
+> Building skills. Solving problems.
+> Improving every day.
+```
+
+---
+
 
 ---
 
