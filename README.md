@@ -56,15 +56,19 @@ Mi objetivo es documentar mi evolución y construir un portfolio que refleje tod
 
 ---
 
-## 📊 GitHub Statistics
+
+---
+
+## 📊 SYSTEM STATISTICS
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=PablooRM&show_icons=true&theme=merko&hide_border=true&locale=es&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9)
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=PablooRM&show_icons=true&theme=merko&hide_border=true&bg_color=050807&title_color=00FF41&icon_color=00FF41&text_color=C9FFD2&locale=es" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PablooRM&layout=compact&theme=merko&hide_border=true&locale=es&bg_color=000000&title_color=00FF41&text_color=C9D1D9)
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=PablooRM&layout=compact&theme=merko&hide_border=true&bg_color=050807&title_color=00FF41&text_color=C9FFD2&locale=es" />
 
 </div>
+
 
 ---
 
