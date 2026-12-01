@@ -1,0 +1,63 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020805"/>
+      <stop offset="100%" stop-color="#001508"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="470" rx="14" fill="url(#bg)"/>
+  <rect x="2" y="2" width="996" height="466" rx="12"
+        fill="none" stroke="#00FF41" stroke-opacity=".55"/>
+
+  <rect x="2" y="2" width="996" height="48" rx="12" fill="#003B16"/>
+  <rect x="2" y="38" width="996" height="12" fill="#003B16"/>
+
+  <circle cx="27" cy="25" r="6" fill="#00FF41"/>
+  <circle cx="49" cy="25" r="6" fill="#008F32"/>
+  <circle cx="71" cy="25" r="6" fill="#006B27"/>
+
+  <text x="95" y="31" fill="#00FF41" font-family="monospace"
+        font-size="17" font-weight="bold">MATRIX TERMINAL // USER PROFILE</text>
+  <text x="965" y="31" text-anchor="end" fill="#00FF41"
+        font-family="monospace" font-size="13">ONLINE</text>
+
+  <text x="45" y="91" fill="#00FF41" font-family="monospace"
+        font-size="16" filter="url(#glow)">C:\MATRIX\USERS\PABLO&gt; whoami</text>
+
+  <text x="45" y="139" fill="#00FF41" font-family="monospace"
+        font-size="31" font-weight="bold" filter="url(#glow)">PABLO RAMOS</text>
+  <text x="45" y="169" fill="#C9FFD2" font-family="monospace"
+        font-size="18">WEB DEVELOPER IN PROGRESS // DAW</text>
+
+  <line x1="45" y1="192" x2="955" y2="192"
+        stroke="#00FF41" stroke-opacity=".45"/>
+
+  <text x="45" y="226" fill="#00FF41" font-family="monospace"
+        font-size="17" font-weight="bold">[ EDUCATION ]</text>
+  <text x="65" y="257" fill="#C9FFD2" font-family="monospace"
+        font-size="16">&gt; Desarrollo de Aplicaciones Web (DAW)</text>
+  <text x="65" y="283" fill="#C9FFD2" font-family="monospace"
+        font-size="16">&gt; Sistemas Microinformáticos y Redes (SMR)</text>
+
+  <line x1="45" y1="307" x2="955" y2="307"
+        stroke="#00FF41" stroke-opacity=".3"/>
+
+  <text x="45" y="340" fill="#00FF41" font-family="monospace"
+        font-size="17" font-weight="bold">[ CURRENT OBJECTIVES ]</text>
+  <text x="65" y="369" fill="#C9FFD2" font-family="monospace"
+        font-size="15">&gt; Object-Oriented Programming  |  Software Development</text>
+  <text x="65" y="395" fill="#C9FFD2" font-family="monospace"
+        font-size="15">&gt; Databases &amp; SQL  |  Git &amp; Version Control</text>
+
+  <text x="45" y="445" fill="#00FF41" font-family="monospace"
+        font-size="14">C:\MATRIX\USERS\PABLO&gt; SYSTEM READY_</text>
+</svg>
