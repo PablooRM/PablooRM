@@ -22,41 +22,13 @@ Construyendo mi camino en el desarrollo de software, aprendiendo a resolver prob
 
 ---
 
-
 ## 🟢 USER PROFILE
 
 <div align="center">
-
-`C:\MATRIX\USERS\PABLO> whoami`
-
-### PABLO RAMOS
-
-**Desarrollador en formación · DAW**
-
+  <img src="./user-profile.svg"
+       width="100%"
+       alt="Pablo Ramos - Matrix User Profile"/>
 </div>
-
-```text
-[ EDUCATION ]
-
-> Desarrollo de Aplicaciones Web (DAW)
-> Sistemas Microinformáticos y Redes (SMR)
-
-[ CURRENT OBJECTIVES ]
-
-> Object-Oriented Programming
-> Software Development
-> Databases & SQL
-> Git & Version Control
-
-[ SYSTEM MESSAGE ]
-
-> Learning continuously.
-> Building skills. Solving problems.
-> Improving every day.
-```
-
----
-
 
 ---
 
