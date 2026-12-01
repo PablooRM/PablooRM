@@ -75,11 +75,12 @@ Construyendo mi camino en el desarrollo de software, aprendiendo a resolver prob
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/PablooRM/PablooRM/output/matrix-rain-v2-dark.svg">
+    srcset="https://raw.githubusercontent.com/PablooRM/PablooRM/matrix-output/matrix-rain-v2-dark.svg">
   <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/PablooRM/PablooRM/output/matrix-rain-v2-light.svg">
+    srcset="https://raw.githubusercontent.com/PablooRM/PablooRM/matrix-output/matrix-rain-v2-light.svg">
   <img alt="Matrix Rain Contribution Graph"
-    src="https://raw.githubusercontent.com/PablooRM/PablooRM/output/matrix-rain-v2-dark.svg">
+    src="https://raw.githubusercontent.com/PablooRM/PablooRM/matrix-output/matrix-rain-v2-dark.svg"
+    width="100%">
 </picture>
 
 </div>
