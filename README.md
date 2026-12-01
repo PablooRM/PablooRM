@@ -68,13 +68,24 @@ Mi objetivo es documentar mi evolución y construir un portfolio que refleje tod
 
 ---
 
-## 🐍 Contribution Snake
+
+---
+
+## 🟢 Matrix Contribution System
 
 <div align="center">
 
-![Snake animation](https://raw.githubusercontent.com/PablooRM/PablooRM/output/github-contribution-grid-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/PablooRM/PablooRM/output/matrix-rain-v2-dark.svg">
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/PablooRM/PablooRM/output/matrix-rain-v2-light.svg">
+  <img alt="Matrix Rain Contribution Graph"
+    src="https://raw.githubusercontent.com/PablooRM/PablooRM/output/matrix-rain-v2-dark.svg">
+</picture>
 
 </div>
+
 
 ---
 
