@@ -32,20 +32,30 @@ Construyendo mi camino en el desarrollo de software, aprendiendo a resolver prob
 
 ---
 
+
 ## ⚡ Tecnologías y herramientas
 
-**Lenguajes y desarrollo**
+<div align="center">
+
+`C:\MATRIX\USERS\PABLO> load_skills.exe`
+
+### [ LANGUAGES & DEVELOPMENT ]
 
 ![C#](https://img.shields.io/badge/C%23-003B00?style=for-the-badge&logo=csharp&logoColor=00FF41)
 ![.NET](https://img.shields.io/badge/.NET-003B00?style=for-the-badge&logo=dotnet&logoColor=00FF41)
-![SQL](https://img.shields.io/badge/SQL-003B00?style=for-the-badge&logo=databricks&logoColor=00FF41)
+![SQL](https://img.shields.io/badge/SQL-003B00?style=for-the-badge&logoColor=00FF41)
 
-**Herramientas**
+### [ TOOLS ]
 
 ![Git](https://img.shields.io/badge/Git-003B00?style=for-the-badge&logo=git&logoColor=00FF41)
 ![GitHub](https://img.shields.io/badge/GitHub-003B00?style=for-the-badge&logo=github&logoColor=00FF41)
 ![Rider](https://img.shields.io/badge/JetBrains_Rider-003B00?style=for-the-badge&logo=rider&logoColor=00FF41)
 ![Oracle](https://img.shields.io/badge/Oracle_SQL-003B00?style=for-the-badge&logo=oracle&logoColor=00FF41)
+
+`[ ALL SYSTEMS OPERATIONAL ]`
+
+</div>
+
 
 ---
 
