@@ -31,7 +31,7 @@ Construyendo mi camino en el desarrollo de software, aprendiendo a resolver prob
 
 ---
 
-## ⚡ TECNOLOGÍAS Y HERRAMIENTAS
+## ⚡ SKILLS & TOOLS
 
 <div align="center">
   <img src="./user-skills.svg"
