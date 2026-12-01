@@ -41,17 +41,33 @@ Construyendo mi camino en el desarrollo de software, aprendiendo a resolver prob
 
 ---
 
-## 📂 Proyectos
 
-En este perfil encontrarás:
+## 📁 PROJECT DATABASE
 
-- Ejercicios y prácticas de programación en C#.
-- Proyectos académicos de DAW.
-- Prácticas de bases de datos y SQL.
-- Ejercicios de Git y control de versiones.
-- Proyectos personales y experimentos.
+<sub>Repositorio de proyectos, prácticas y experimentos desarrollados durante mi formación como desarrollador.</sub>
 
-Mi objetivo es documentar mi evolución y construir un portfolio que refleje todo lo que voy aprendiendo.
+---
+
+### 🟢 01. PROGRAMACIÓN DAW | 2026–2027
+
+<a href="https://github.com/PablooRM/Programacion-DAW-2026-2027">
+  <img src="https://img.shields.io/badge/OPEN%20PROJECT-008F45?style=for-the-badge&logo=github&logoColor=white" alt="Open project">
+</a>
+<img src="https://img.shields.io/badge/C%23-.NET-008F45?style=for-the-badge&logo=csharp&logoColor=white" alt="C# .NET">
+<img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-008F45?style=for-the-badge" alt="In progress">
+
+Repositorio académico donde documento mi aprendizaje de programación con C#.
+
+- Fundamentos de programación.
+- Programación estructurada y modular.
+- Arrays y cadenas.
+- Programación orientada a objetos.
+- Ejercicios prácticos organizados por unidades.
+
+---
+
+**MORE PROJECTS LOADING...** `SYSTEM STATUS: ACTIVE`
+
 
 ---
 
