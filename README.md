@@ -7,7 +7,6 @@
 
 ---
 
-
 <div align="center">
 
 ### `> SYSTEM INITIALIZED...`
@@ -32,26 +31,32 @@ Construyendo mi camino en el desarrollo de software, aprendiendo a resolver prob
 
 ---
 
-
-
 ## ⚡ TECNOLOGÍAS Y HERRAMIENTAS
 
-**[ LANGUAGES & DEVELOPMENT ]**
+<div align="center">
 
-<p align="center">
+`C:\MATRIX\USERS\PABLO> load_skills.exe`
+
+<p><strong>[ LANGUAGES & DEVELOPMENT ]</strong></p>
+
+<p>
   <img src="https://img.shields.io/badge/C%23-003B00?style=for-the-badge&logo=csharp&logoColor=00FF41"/>
   <img src="https://img.shields.io/badge/.NET-003B00?style=for-the-badge&logo=dotnet&logoColor=00FF41"/>
   <img src="https://img.shields.io/badge/SQL-003B00?style=for-the-badge&logo=databricks&logoColor=00FF41"/>
 </p>
 
-**[ TOOLS ]**
+<p><strong>[ TOOLS ]</strong></p>
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Git-003B00?style=for-the-badge&logo=git&logoColor=00FF41"/>
   <img src="https://img.shields.io/badge/GitHub-003B00?style=for-the-badge&logo=github&logoColor=00FF41"/>
   <img src="https://img.shields.io/badge/JetBrains_Rider-003B00?style=for-the-badge&logo=rider&logoColor=00FF41"/>
   <img src="https://img.shields.io/badge/Oracle_SQL-003B00?style=for-the-badge&logo=oracle&logoColor=00FF41"/>
 </p>
+
+`[ SKILLS LOADED ]`
+
+</div>
 
 ---
 
@@ -69,9 +74,6 @@ Mi objetivo es documentar mi evolución y construir un portfolio que refleje tod
 
 ---
 
-
----
-
 ## 📊 SYSTEM STATISTICS
 
 <div align="center">
@@ -81,10 +83,6 @@ Mi objetivo es documentar mi evolución y construir un portfolio que refleje tod
 <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=PablooRM&layout=compact&theme=merko&hide_border=true&bg_color=050807&title_color=00FF41&text_color=C9FFD2&locale=es" />
 
 </div>
-
-
----
-
 
 ---
 
@@ -102,7 +100,6 @@ Mi objetivo es documentar mi evolución y construir un portfolio que refleje tod
 </picture>
 
 </div>
-
 
 ---
 
