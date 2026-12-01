@@ -1,4 +1,12 @@
-![Matrix Header](https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:003B00&height=190&section=header&text=PabloRM&fontSize=60&fontColor=00FF41&animation=twinkling&stroke=00FF41&strokeWidth=1&desc=DAW%20DEVELOPER&descSize=18&descColor=00FF41&descAlignY=75)
+
+<div align="center">
+  <img src="./pabloram_matrix_terminal.gif"
+       width="100%"
+       alt="Pablo Ramos - Matrix Terminal"/>
+</div>
+
+---
+
 
 <div align="center">
 
