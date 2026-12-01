@@ -1,4 +1,4 @@
-
+ 
 <div align="center">
   <img src="./pabloram_matrix_terminal.gif"
        width="100%"
@@ -41,45 +41,19 @@ Construyendo mi camino en el desarrollo de software, aprendiendo a resolver prob
 
 ---
 
-
 ## 📁 PROJECT DATABASE
 
 <sub>Repositorio de proyectos, prácticas y experimentos desarrollados durante mi formación como desarrollador.</sub>
 
 ---
 
-
-<table>
-<tr>
-<td>
-
-<strong>🟢 01 / ACADEMIC PROJECT</strong>
-
-# PROGRAMACIÓN DAW
-
-**Desarrollo de Aplicaciones Web · 2026–2027**
-
-Repositorio de aprendizaje donde documento mi evolución en programación mediante C#, ejercicios prácticos y proyectos organizados por unidades.
-
-<img src="https://img.shields.io/badge/C%23-008F45?style=flat-square&logo=csharp&logoColor=white" />
-<img src="https://img.shields.io/badge/.NET-008F45?style=flat-square&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/GIT-008F45?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/IN_PROGRESS-008F45?style=flat-square" />
-
-**CONTENIDO**
-
-- Fundamentos de programación
-- Programación estructurada y modular
-- Arrays y cadenas
-- Programación orientada a objetos
-
-[↗ EXPLORAR REPOSITORIO](https://github.com/PablooRM/Programacion-DAW-2026-2027)
-
-</td>
-</tr>
-</table>
-
-
+<div align="center">
+  <a href="https://github.com/PablooRM/Programacion-DAW-2026-2027">
+    <img src="./project-daw.svg"
+         width="100%"
+         alt="Matrix Terminal - Programación DAW 2026-2027"/>
+  </a>
+</div>
 
 ---
 
