@@ -1,0 +1,53 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#001b09"/>
+      <stop offset="1" stop-color="#000b04"/>
+    </linearGradient>
+    <linearGradient id="header" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#003b15"/>
+      <stop offset="1" stop-color="#001c0a"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="996" height="386" rx="18" fill="url(#bg)" stroke="#008f45" stroke-width="2"/>
+
+  <path d="M20 2 H980 Q998 2 998 20 V58 H2 V20 Q2 2 20 2Z" fill="url(#header)"/>
+  <circle cx="27" cy="30" r="7" fill="#00ff41" filter="url(#glow)"/>
+  <circle cx="49" cy="30" r="7" fill="#00a832"/>
+  <circle cx="71" cy="30" r="7" fill="#006b28"/>
+
+  <g fill="#00ff41" font-family="Consolas, monospace">
+    <text x="105" y="36" font-size="17" font-weight="bold">MATRIX TERMINAL // PROJECT DATABASE</text>
+    <text x="900" y="35" font-size="11">ONLINE</text>
+
+    <text x="45" y="91" font-size="14">C:\MATRIX\PROJECTS&gt; load_project.exe DAW</text>
+    <text x="45" y="137" font-size="24" font-weight="bold">[ 01 // ACADEMIC PROJECT ]</text>
+
+    <text x="45" y="187" font-size="31" font-weight="bold" filter="url(#glow)">PROGRAMACIÓN DAW</text>
+    <text x="45" y="218" font-size="14">DESARROLLO DE APLICACIONES WEB  //  2026–2027</text>
+
+    <text x="45" y="260" font-size="15">LANGUAGE: C#</text>
+    <text x="350" y="260" font-size="15">PLATFORM: .NET</text>
+    <text x="680" y="260" font-size="15">TOOLS: GIT / RIDER</text>
+
+    <text x="45" y="306" font-size="13">01  FUNDAMENTOS Y PROGRAMACIÓN ESTRUCTURADA</text>
+    <text x="45" y="329" font-size="13">02  ARRAYS, CADENAS Y PROGRAMACIÓN ORIENTADA A OBJETOS</text>
+
+    <text x="45" y="365" font-size="13">C:\MATRIX\PROJECTS&gt; STATUS: IN PROGRESS_</text>
+  </g>
+
+  <g fill="none" stroke="#008f45" stroke-width="1">
+    <rect x="30" y="69" width="940" height="1" opacity=".6"/>
+    <rect x="30" y="235" width="940" height="1" opacity=".6"/>
+    <rect x="30" y="343" width="940" height="1" opacity=".6"/>
+  </g>
+</svg>
