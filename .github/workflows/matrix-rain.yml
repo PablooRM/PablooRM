@@ -26,6 +26,16 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
 
+                - name: Inspect generated SVG files
+        shell: bash
+        run: |
+          echo "Checking dist directory..."
+          if [ -d dist ]; then
+            find dist -maxdepth 2 -type f -print
+          else
+            echo "The dist directory does not exist"
+          fi
+
       - name: Deploy SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
